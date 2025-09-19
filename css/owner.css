@@ -1,0 +1,106 @@
+body, h1, h2, h3, p {
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #343a40;
+}
+.navbar a {
+    color: #fff !important;
+    transition: color 0.3s ease;
+}
+.navbar a:hover {
+    color: #d9534f !important;
+}
+
+/* Tabel */
+.table {
+    border: 2px solid #dc3545; /* Garis tepi tabel berwarna merah */
+    border-radius: 8px; /* Sudut tabel melengkung */
+    
+}
+.table thead {
+    background-color: #dc3545; /* Warna latar belakang header tabel */
+    color: #ffffff; /* Warna teks header tabel */
+}
+.table tbody tr:nth-child(odd) {
+    background-color: #ffffff; /* Warna latar belakang baris ganjil */
+}
+.table tbody tr:nth-child(even) {
+    background-color: #f8f9fa; /* Warna latar belakang baris genap */
+}
+.table tbody tr:hover {
+    background-color: #e9ecef; /* Warna latar belakang baris saat hover */
+}
+.table th, .table td {
+    border: 1px solid #dc3545; /* Garis tepi sel tabel berwarna merah */
+    text-align: center; /* Teks tengah di dalam sel tabel */
+}
+.table .btn-danger {
+    background-color: #dc3545; /* Warna tombol hapus */
+    border-color: #dc3545; /* Garis tepi tombol hapus */
+}
+.table .btn-danger:hover {
+    background-color: #c82333; /* Warna tombol hapus saat hover */
+    border-color: #bd2130; /* Garis tepi tombol hapus saat hover */
+}
+.mt-3 {
+    margin-bottom: 20px;
+}
+
+/* input data */
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh; /* Menyesuaikan tinggi tampilan */
+}
+
+.form-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #dc3545; /* Merah */
+    width: 100%;
+    max-width: 1000px; /* Batasan lebar maksimal */
+}
+
+.form-group label {
+    color: #dc3545; /* Warna teks label */
+}
+
+.form-control {
+    border-color: #dc3545; /* Warna tepi input */
+    border-radius: 4px; /* Sudut melengkung untuk input */
+}
+
+.form-control:focus {
+    border-color: #c82333; /* Warna tepi input saat fokus */
+    box-shadow: none; /* Hapus bayangan saat fokus */
+}
+
+.btn-primary {
+    background-color: #dc3545; /* Warna tombol utama */
+    border-color: #dc3545; /* Garis tepi tombol utama */
+}
+
+.btn-primary:hover {
+    background-color: #c82333; /* Warna tombol utama saat hover */
+    border-color: #bd2130; /* Garis tepi tombol utama saat hover */
+}
+
+/* Footer */
+.footer {
+    background-color: #343a40;
+    color: #fff;
+    padding: 20px;
+}
